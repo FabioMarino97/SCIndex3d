@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "SCIndex3d: Wolfram Language packages for the superconformal index of 3d N>=2 gauge theories"
+abstract: "Wolfram Language packages for the superconformal index of 3d N>=2 gauge theories on S^2 x S^1, its Hilbert series limits, and the drawing of quivers."
+authors:
+  - family-names: Marino
+    given-names: Fabio
+    website: "https://inspirehep.net/authors/2619963"
+  - family-names: Sperling
+    given-names: Marcus
+    website: "https://inspirehep.net/authors/1261572"
+version: "3.0"
+date-released: 2026-12-03
+license: MIT
+keywords:
+  - superconformal index
+  - 3d supersymmetric gauge theories
+  - Hilbert series
+  - quivers
+  - Wolfram Language

@@ -1,0 +1,5 @@
+# macOS
+.DS_Store
+
+# Private notebooks, not part of the repository
+Workspace/
