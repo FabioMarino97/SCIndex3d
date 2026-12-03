@@ -60,10 +60,10 @@ The theory U(1)–U(2) with flavours [1] and [3], given by its quiver matrix: on
 
 ```mathematica
 (*           adjacency          rank  CS  θ     U  SU SO Sp E  *)
-quiver = {{1/2, 1,   1, 0,      1,   0,  0,    1, 0, 0, 0, 0},   (* U(1) *)
-          {1,   1/2, 0, 1,      2,   0,  0,    1, 0, 0, 0, 0},   (* U(2) *)
-          {1,   0,   0, 0,     -1,   0,  0,    1, 0, 0, 0, 0},   (* [1]  *)
-          {0,   1,   0, 0,     -3,   0,  0,    1, 0, 0, 0, 0}};  (* [3]  *)
+quiver = {{1/2, 1,   1, 0,      1,    0,  0,    1, 0, 0, 0, 0},   (* U(1) *)
+          {1,   1/2, 0, 1,      2,    0,  0,    1, 0, 0, 0, 0},   (* U(2) *)
+          {1,   0,   0, 0,     -1,    0,  0,    1, 0, 0, 0, 0},   (* [1]  *)
+          {0,   1,   0, 0,     -3,    0,  0,    1, 0, 0, 0, 0}};  (* [3]  *)
 QuiverPlot[quiver]
 
 (* The theory, and the fluxes whose bare monopole has R-charge <= 2 *)
