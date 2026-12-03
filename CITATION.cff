@@ -10,6 +10,7 @@ authors:
   - family-names: Sperling
     given-names: Marcus
     website: "https://inspirehep.net/authors/1261572"
+repository-code: "https://github.com/FabioMarino97/SCIndex3d"
 version: "3.0"
 date-released: 2026-12-03
 license: MIT
