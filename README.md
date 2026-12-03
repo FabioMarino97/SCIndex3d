@@ -1,6 +1,6 @@
 # SCIndex3d
 
-Wolfram Language packages for the **superconformal index of 3d 𝒩≥2 gauge theories** on S²×S¹, and for **drawing their quivers**.
+Wolfram Language packages for the **superconformal index of 3d 𝒩≥2 gauge theories** on S²×S¹.
 
 | Package | What it does |
 |---|---|
