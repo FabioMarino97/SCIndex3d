@@ -498,7 +498,7 @@ A quiver is given by two matrices: `Quiver`, the nodes and their links, and `Cha
 For example, U(1)₁ − U(2)₋₂ − [3] is the 3 × 11 matrix
 
 ```
-                 A            rank  CS  θ     U SU SO Sp  E
+                 A            rank  CS  θ      U SU SO Sp  E
 node 1     | 0  1  0 |      |  1 |  1 | 0 |  | 1  0  0  0  0 |
 node 2     | 1  0  1 |      |  2 | -2 | 0 |  | 1  0  0  0  0 |
 node 3     | 0  1  0 |      | -3 |  0 | 0 |  | 1  0  0  0  0 |
